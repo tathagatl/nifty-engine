@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-11-30",
+  "mode": "paper",
+  "market": {
+    "ok": false,
+    "close": 26150.55078125,
+    "fast": 23720.80890625,
+    "slow": 24005.191220703124
+  },
+  "breakers": {
+    "entries_allowed": true,
+    "reasons": [],
+    "month_pnl": 0,
+    "equity": 40000
+  },
+  "action_required": false,
+  "actions": [],
+  "signals": [],
+  "passed_over": [],
+  "opened": [],
+  "exits": [],
+  "skipped": [],
+  "positions": [],
+  "stats": {
+    "trades": 0
+  },
+  "generated_at": "2026-12-01T04:10:20.763416+00:00",
+  "universe_size": 481,
+  "data": {
+    "latest_stock_date": "2026-11-30",
+    "index_last_real": "2026-11-30",
+    "yahoo_stock_end": "2026-11-27",
+    "yahoo_index_end": "2026-11-30",
+    "nse_days_added": [
+      "2026-11-30"
+    ],
+    "index_filled_from_etf": []
+  }
+}
