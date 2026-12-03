@@ -1,0 +1,78 @@
+{
+  "as_of": "2026-12-03",
+  "mode": "paper",
+  "market": {
+    "ok": false,
+    "close": 25648.5,
+    "fast": 23868.3519140625,
+    "slow": 24005.230966796877
+  },
+  "breakers": {
+    "entries_allowed": true,
+    "reasons": [],
+    "month_pnl": 0,
+    "equity": 40000
+  },
+  "action_required": false,
+  "actions": [],
+  "signals": [],
+  "passed_over": [
+    {
+      "symbol": "AUROPHARMA",
+      "signal_date": "2026-12-03",
+      "close": 1878.4,
+      "base_high": 1859.9,
+      "base_low": 1769.3,
+      "base_days": 17,
+      "stop": 1760.45,
+      "risk_per_share": 117.95,
+      "risk_pct": 0.0628,
+      "qty": 7,
+      "value": 13148.8,
+      "max_loss": 825.65,
+      "target": 2114.35,
+      "max_entry": 1934.75,
+      "volume_ratio": 1.72,
+      "rs_pct": 0.882,
+      "sector": "Healthcare",
+      "why_not": "market filter off"
+    },
+    {
+      "symbol": "UNOMINDA",
+      "signal_date": "2026-12-03",
+      "close": 1430.0,
+      "base_high": 1409.7,
+      "base_low": 1335.0,
+      "base_days": 15,
+      "stop": 1328.3,
+      "risk_per_share": 101.7,
+      "risk_pct": 0.0711,
+      "qty": 9,
+      "value": 12870.0,
+      "max_loss": 915.3,
+      "target": 1633.4,
+      "max_entry": 1472.9,
+      "volume_ratio": 3.68,
+      "rs_pct": 0.873,
+      "sector": "Automobile and Auto Components",
+      "why_not": "market filter off"
+    }
+  ],
+  "opened": [],
+  "exits": [],
+  "skipped": [],
+  "positions": [],
+  "stats": {
+    "trades": 0
+  },
+  "generated_at": "2026-12-03T16:03:30.994021+00:00",
+  "universe_size": 482,
+  "data": {
+    "latest_stock_date": "2026-12-03",
+    "index_last_real": "2026-12-03",
+    "yahoo_stock_end": "2026-12-03",
+    "yahoo_index_end": "2026-12-03",
+    "nse_days_added": [],
+    "index_filled_from_etf": []
+  }
+}
