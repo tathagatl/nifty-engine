@@ -1,0 +1,80 @@
+{
+  "as_of": "2026-12-04",
+  "mode": "paper",
+  "market": {
+    "ok": false,
+    "close": 25698.9,
+    "fast": 23914.0438984375,
+    "slow": 24004.049714843753
+  },
+  "breakers": {
+    "entries_allowed": true,
+    "reasons": [],
+    "month_pnl": 0,
+    "equity": 40000
+  },
+  "action_required": false,
+  "actions": [],
+  "signals": [],
+  "passed_over": [
+    {
+      "symbol": "PETRONET",
+      "signal_date": "2026-12-04",
+      "close": 345.0,
+      "base_high": 336.3,
+      "base_low": 321.3,
+      "base_days": 16,
+      "stop": 319.65,
+      "risk_per_share": 25.35,
+      "risk_pct": 0.0735,
+      "qty": 39,
+      "value": 13455.0,
+      "max_loss": 988.65,
+      "target": 395.7,
+      "max_entry": 355.35,
+      "volume_ratio": 1.54,
+      "rs_pct": 0.882,
+      "sector": "Oil Gas & Consumable Fuels",
+      "why_not": "market filter off"
+    },
+    {
+      "symbol": "RBLBANK",
+      "signal_date": "2026-12-04",
+      "close": 408.9,
+      "base_high": 403.05,
+      "base_low": 380.0,
+      "base_days": 16,
+      "stop": 378.1,
+      "risk_per_share": 30.8,
+      "risk_pct": 0.0753,
+      "qty": 32,
+      "value": 13084.8,
+      "max_loss": 985.6,
+      "target": 470.5,
+      "max_entry": 421.15,
+      "volume_ratio": 2.22,
+      "rs_pct": 0.772,
+      "sector": "Financial Services",
+      "why_not": "market filter off"
+    }
+  ],
+  "opened": [],
+  "exits": [],
+  "skipped": [],
+  "positions": [],
+  "stats": {
+    "trades": 0
+  },
+  "generated_at": "2026-12-04T21:37:21.462674+00:00",
+  "universe_size": 482,
+  "data": {
+    "latest_stock_date": "2026-12-04",
+    "index_last_real": "2026-12-04",
+    "yahoo_stock_end": "2026-12-03",
+    "yahoo_index_end": "2026-12-03",
+    "nse_days_added": [
+      "2026-12-04"
+    ],
+    "index_filled_from_etf": []
+  }
+}

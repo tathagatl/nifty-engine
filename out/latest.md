@@ -1,6 +1,6 @@
-# Swing engine · 2026-12-03 · PAPER
+# Swing engine · 2026-12-04 · PAPER
 
-**Market filter:** OFF (Nifty 50 25,648, 50-day 23,868, 200-day 24,005)
+**Market filter:** OFF (Nifty 50 25,699, 50-day 23,914, 200-day 24,004)
 **New entries:** blocked (market filter off)
 **Swing bucket:** ₹40,000 · this month ₹0
 
@@ -14,8 +14,8 @@ None today.
 None.
 
 ## Setups not taken
-- AUROPHARMA (₹1878.40): market filter off
-- UNOMINDA (₹1430.00): market filter off
+- PETRONET (₹345.00): market filter off
+- RBLBANK (₹408.90): market filter off
 
 ## Record so far
 No closed trades yet.
