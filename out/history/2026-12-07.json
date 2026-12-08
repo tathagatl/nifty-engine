@@ -1,0 +1,60 @@
+{
+  "as_of": "2026-12-07",
+  "mode": "paper",
+  "market": {
+    "ok": false,
+    "close": 25921.19921875,
+    "fast": 23965.887890625,
+    "slow": 24003.88646484375
+  },
+  "breakers": {
+    "entries_allowed": true,
+    "reasons": [],
+    "month_pnl": 0,
+    "equity": 40000
+  },
+  "action_required": false,
+  "actions": [],
+  "signals": [],
+  "passed_over": [
+    {
+      "symbol": "GAIL",
+      "signal_date": "2026-12-07",
+      "close": 196.41,
+      "base_high": 192.3,
+      "base_low": 183.52,
+      "base_days": 20,
+      "stop": 182.6,
+      "risk_per_share": 13.81,
+      "risk_pct": 0.0703,
+      "qty": 72,
+      "value": 14141.52,
+      "max_loss": 994.32,
+      "target": 224.05,
+      "max_entry": 202.3,
+      "volume_ratio": 2.03,
+      "rs_pct": 0.779,
+      "sector": "Oil Gas & Consumable Fuels",
+      "why_not": "market filter off"
+    }
+  ],
+  "opened": [],
+  "exits": [],
+  "skipped": [],
+  "positions": [],
+  "stats": {
+    "trades": 0
+  },
+  "generated_at": "2026-12-08T03:09:55.323090+00:00",
+  "universe_size": 484,
+  "data": {
+    "latest_stock_date": "2026-12-07",
+    "index_last_real": "2026-12-07",
+    "yahoo_stock_end": "2026-12-04",
+    "yahoo_index_end": "2026-12-07",
+    "nse_days_added": [
+      "2026-12-07"
+    ],
+    "index_filled_from_etf": []
+  }
+}
