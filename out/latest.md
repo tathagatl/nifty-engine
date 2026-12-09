@@ -1,7 +1,7 @@
-# Swing engine · 2026-12-07 · PAPER
+# Swing engine · 2026-12-08 · PAPER
 
-**Market filter:** OFF (Nifty 50 25,921, 50-day 23,966, 200-day 24,004)
-**New entries:** blocked (market filter off)
+**Market filter:** ON (Nifty 50 25,935, 50-day 24,016, 200-day 24,005)
+**New entries:** allowed
 **Swing bucket:** ₹40,000 · this month ₹0
 
 ## Actions for you
@@ -12,9 +12,6 @@ None today.
 
 ## Open positions
 None.
-
-## Setups not taken
-- GAIL (₹196.41): market filter off
 
 ## Record so far
 No closed trades yet.
