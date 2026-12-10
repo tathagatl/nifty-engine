@@ -1,0 +1,59 @@
+{
+  "as_of": "2026-12-09",
+  "mode": "paper",
+  "market": {
+    "ok": true,
+    "close": 25963.349609375,
+    "fast": 24073.6638671875,
+    "slow": 24006.988466796876
+  },
+  "breakers": {
+    "entries_allowed": true,
+    "reasons": [],
+    "month_pnl": 0,
+    "equity": 40000
+  },
+  "action_required": false,
+  "actions": [],
+  "signals": [
+    {
+      "symbol": "MOTILALOFS",
+      "signal_date": "2026-12-09",
+      "close": 1279.5,
+      "base_high": 1277.8,
+      "base_low": 1184.55,
+      "base_days": 17,
+      "stop": 1178.6,
+      "risk_per_share": 100.9,
+      "risk_pct": 0.0789,
+      "qty": 9,
+      "value": 11515.5,
+      "max_loss": 908.1,
+      "target": 1481.3,
+      "max_entry": 1317.85,
+      "volume_ratio": 2.86,
+      "rs_pct": 0.949,
+      "sector": "Financial Services"
+    }
+  ],
+  "passed_over": [],
+  "opened": [],
+  "exits": [],
+  "skipped": [],
+  "positions": [],
+  "stats": {
+    "trades": 0
+  },
+  "generated_at": "2026-12-10T04:31:15.803733+00:00",
+  "universe_size": 486,
+  "data": {
+    "latest_stock_date": "2026-12-09",
+    "index_last_real": "2026-12-09",
+    "yahoo_stock_end": "2026-12-08",
+    "yahoo_index_end": "2026-12-09",
+    "nse_days_added": [
+      "2026-12-09"
+    ],
+    "index_filled_from_etf": []
+  }
+}
