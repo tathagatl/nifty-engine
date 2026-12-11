@@ -1,9 +1,8 @@
 {
   "as_of": "2026-12-10",
   "action_required": false,
-  "signals": 0,
-  "open_positions": 1,
-  "checked_at": "2026-12-11T06:47:40.088118+00:00",
+  "note": "no new trading day",
+  "checked_at": "2026-12-11T08:14:01.635568+00:00",
   "latest_stock_date": "2026-12-10",
   "index_last_real": "2026-12-10",
   "yahoo_stock_end": "2026-12-09",
