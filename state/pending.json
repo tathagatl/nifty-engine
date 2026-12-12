@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "symbol": "INDIGO",
+    "signal_date": "2026-12-11",
+    "close": 5820.0,
+    "base_high": 5765.0,
+    "base_low": 5394.6,
+    "base_days": 22,
+    "stop": 5367.6,
+    "risk_per_share": 452.4,
+    "risk_pct": 0.0777,
+    "qty": 2,
+    "value": 11640.0,
+    "max_loss": 904.8,
+    "target": 6724.8,
+    "max_entry": 5994.6,
+    "volume_ratio": 1.54,
+    "rs_pct": 0.842,
+    "sector": "Services"
+  }
+]
