@@ -2,11 +2,13 @@
   "as_of": "2026-12-15",
   "action_required": false,
   "note": "no new trading day",
-  "checked_at": "2026-12-15T13:01:06.772201+00:00",
+  "checked_at": "2026-12-16T06:46:42.441325+00:00",
   "latest_stock_date": "2026-12-15",
   "index_last_real": "2026-12-15",
-  "yahoo_stock_end": "2026-12-15",
-  "yahoo_index_end": "2026-12-15",
-  "nse_days_added": [],
+  "yahoo_stock_end": "2026-12-14",
+  "yahoo_index_end": "2026-12-14",
+  "nse_days_added": [
+    "2026-12-15"
+  ],
   "index_filled_from_etf": []
 }
