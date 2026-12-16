@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "mode": "paper",
   "market": {
     "ok": true,
-    "close": 25900.599609375,
-    "fast": 24317.982890625,
-    "slow": 24010.945966796877
+    "close": 25666.7,
+    "fast": 24382.87790625,
+    "slow": 24011.423216796877
   },
   "breakers": {
     "entries_allowed": true,
@@ -17,28 +17,7 @@
   "actions": [],
   "signals": [],
   "passed_over": [],
-  "opened": [
-    {
-      "symbol": "INDIGO",
-      "sector": "Services",
-      "signal_date": "2026-12-11",
-      "entry_date": "2026-12-14",
-      "entry_price": 5800.0,
-      "initial_stop": 5367.6,
-      "stop": 5367.6,
-      "qty": 2,
-      "qty_open": 2,
-      "r": 432.4,
-      "target": 6664.8,
-      "half_done": false,
-      "reached_1r": false,
-      "bars_held": 2,
-      "pending_exit": null,
-      "buy_costs": 13.77,
-      "realized": 0.0,
-      "last_close": 5793.0
-    }
-  ],
+  "opened": [],
   "exits": [],
   "skipped": [],
   "positions": [
@@ -56,11 +35,11 @@
       "target": 1481.3,
       "half_done": false,
       "reached_1r": false,
-      "bars_held": 4,
+      "bars_held": 5,
       "pending_exit": null,
       "buy_costs": 13.67,
       "realized": 0.0,
-      "last_close": 1304.8
+      "last_close": 1257.1
     },
     {
       "symbol": "INDIGO",
@@ -76,24 +55,26 @@
       "target": 6664.8,
       "half_done": false,
       "reached_1r": false,
-      "bars_held": 2,
+      "bars_held": 3,
       "pending_exit": null,
       "buy_costs": 13.77,
       "realized": 0.0,
-      "last_close": 5793.0
+      "last_close": 5800.0
     }
   ],
   "stats": {
     "trades": 0
   },
-  "generated_at": "2026-12-15T10:59:23.130645+00:00",
+  "generated_at": "2026-12-16T21:55:09.079579+00:00",
   "universe_size": 486,
   "data": {
-    "latest_stock_date": "2026-12-15",
-    "index_last_real": "2026-12-15",
+    "latest_stock_date": "2026-12-16",
+    "index_last_real": "2026-12-16",
     "yahoo_stock_end": "2026-12-15",
     "yahoo_index_end": "2026-12-15",
-    "nse_days_added": [],
+    "nse_days_added": [
+      "2026-12-16"
+    ],
     "index_filled_from_etf": []
   }
 }

@@ -1,12 +1,15 @@
 {
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "action_required": false,
-  "note": "no new trading day",
-  "checked_at": "2026-12-16T07:47:27.570586+00:00",
-  "latest_stock_date": "2026-12-14",
-  "index_last_real": "2026-12-14",
-  "yahoo_stock_end": "2026-12-14",
-  "yahoo_index_end": "2026-12-14",
-  "nse_days_added": [],
+  "signals": 0,
+  "open_positions": 2,
+  "checked_at": "2026-12-16T21:55:09.079579+00:00",
+  "latest_stock_date": "2026-12-16",
+  "index_last_real": "2026-12-16",
+  "yahoo_stock_end": "2026-12-15",
+  "yahoo_index_end": "2026-12-15",
+  "nse_days_added": [
+    "2026-12-16"
+  ],
   "index_filled_from_etf": []
 }
