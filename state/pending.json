@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "symbol": "ANANDRATHI",
+    "signal_date": "2026-12-17",
+    "close": 2505.0,
+    "base_high": 2478.4,
+    "base_low": 2344.3,
+    "base_days": 27,
+    "stop": 2332.55,
+    "risk_per_share": 172.45,
+    "risk_pct": 0.0688,
+    "qty": 5,
+    "value": 12525.0,
+    "max_loss": 862.25,
+    "target": 2849.9,
+    "max_entry": 2580.15,
+    "volume_ratio": 1.84,
+    "rs_pct": 0.934,
+    "sector": "Financial Services"
+  }
+]
