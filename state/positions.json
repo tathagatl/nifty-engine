@@ -13,11 +13,11 @@
     "target": 1481.3,
     "half_done": false,
     "reached_1r": false,
-    "bars_held": 7,
+    "bars_held": 8,
     "pending_exit": null,
     "buy_costs": 13.67,
     "realized": 0.0,
-    "last_close": 1316.7
+    "last_close": 1309.0
   },
   {
     "symbol": "INDIGO",
@@ -33,11 +33,11 @@
     "target": 6664.8,
     "half_done": false,
     "reached_1r": false,
-    "bars_held": 5,
+    "bars_held": 6,
     "pending_exit": null,
     "buy_costs": 13.77,
     "realized": 0.0,
-    "last_close": 5582.0
+    "last_close": 5545.0
   },
   {
     "symbol": "ANANDRATHI",
@@ -53,10 +53,10 @@
     "target": 2863.4,
     "half_done": false,
     "reached_1r": false,
-    "bars_held": 1,
+    "bars_held": 2,
     "pending_exit": null,
     "buy_costs": 14.9,
     "realized": 0.0,
-    "last_close": 2540.0
+    "last_close": 2510.0
   }
 ]
