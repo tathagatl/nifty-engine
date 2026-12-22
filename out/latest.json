@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "mode": "paper",
   "market": {
     "ok": true,
-    "close": 25562.55,
-    "fast": 24563.2068984375,
-    "slow": 24013.07921484375
+    "close": 25465.2,
+    "fast": 24627.874898437498,
+    "slow": 24012.922464843752
   },
   "breakers": {
     "entries_allowed": true,
@@ -35,11 +35,11 @@
       "target": 1481.3,
       "half_done": false,
       "reached_1r": false,
-      "bars_held": 8,
+      "bars_held": 9,
       "pending_exit": null,
       "buy_costs": 13.67,
       "realized": 0.0,
-      "last_close": 1309.0
+      "last_close": 1299.7
     },
     {
       "symbol": "INDIGO",
@@ -55,11 +55,11 @@
       "target": 6664.8,
       "half_done": false,
       "reached_1r": false,
-      "bars_held": 6,
+      "bars_held": 7,
       "pending_exit": null,
       "buy_costs": 13.77,
       "realized": 0.0,
-      "last_close": 5545.0
+      "last_close": 5473.0
     },
     {
       "symbol": "ANANDRATHI",
@@ -75,25 +75,25 @@
       "target": 2863.4,
       "half_done": false,
       "reached_1r": false,
-      "bars_held": 2,
+      "bars_held": 3,
       "pending_exit": null,
       "buy_costs": 14.9,
       "realized": 0.0,
-      "last_close": 2510.0
+      "last_close": 2487.9
     }
   ],
   "stats": {
     "trades": 0
   },
-  "generated_at": "2026-12-21T21:49:42.349075+00:00",
+  "generated_at": "2026-12-22T20:00:40.523746+00:00",
   "universe_size": 486,
   "data": {
-    "latest_stock_date": "2026-12-21",
-    "index_last_real": "2026-12-21",
-    "yahoo_stock_end": "2026-12-18",
-    "yahoo_index_end": "2026-12-18",
+    "latest_stock_date": "2026-12-22",
+    "index_last_real": "2026-12-22",
+    "yahoo_stock_end": "2026-12-21",
+    "yahoo_index_end": "2026-12-21",
     "nse_days_added": [
-      "2026-12-21"
+      "2026-12-22"
     ],
     "index_filled_from_etf": []
   }
