@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "date": "2026-12-23",
+    "symbol": "INDIGO",
+    "qty": 2,
+    "price": 5367.6,
+    "reason": "stop",
+    "gross": -864.8,
+    "costs": 40.25,
+    "net": -905.05,
+    "entry_date": "2026-12-14",
+    "entry_price": 5800.0,
+    "r_money": 864.8,
+    "closes_trade": true
+  }
+]

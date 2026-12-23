@@ -1,0 +1,102 @@
+{
+  "as_of": "2026-12-23",
+  "mode": "paper",
+  "market": {
+    "ok": true,
+    "close": 25526.0,
+    "fast": 24687.985914062498,
+    "slow": 24014.659212890627
+  },
+  "breakers": {
+    "entries_allowed": true,
+    "reasons": [],
+    "month_pnl": -905.05,
+    "equity": 39094.95
+  },
+  "action_required": false,
+  "actions": [],
+  "signals": [],
+  "passed_over": [],
+  "opened": [],
+  "exits": [
+    {
+      "date": "2026-12-23",
+      "symbol": "INDIGO",
+      "qty": 2,
+      "price": 5367.6,
+      "reason": "stop",
+      "gross": -864.8,
+      "costs": 40.25,
+      "net": -905.05,
+      "entry_date": "2026-12-14",
+      "entry_price": 5800.0,
+      "r_money": 864.8,
+      "closes_trade": true
+    }
+  ],
+  "skipped": [],
+  "positions": [
+    {
+      "symbol": "MOTILALOFS",
+      "sector": "Financial Services",
+      "signal_date": "2026-12-09",
+      "entry_date": "2026-12-10",
+      "entry_price": 1279.5,
+      "initial_stop": 1178.6,
+      "stop": 1178.6,
+      "qty": 9,
+      "qty_open": 9,
+      "r": 100.9,
+      "target": 1481.3,
+      "half_done": false,
+      "reached_1r": false,
+      "bars_held": 10,
+      "pending_exit": null,
+      "buy_costs": 13.67,
+      "realized": 0.0,
+      "last_close": 1306.9
+    },
+    {
+      "symbol": "ANANDRATHI",
+      "sector": "Financial Services",
+      "signal_date": "2026-12-17",
+      "entry_date": "2026-12-18",
+      "entry_price": 2509.5,
+      "initial_stop": 2332.55,
+      "stop": 2332.55,
+      "qty": 5,
+      "qty_open": 5,
+      "r": 176.95,
+      "target": 2863.4,
+      "half_done": false,
+      "reached_1r": false,
+      "bars_held": 4,
+      "pending_exit": null,
+      "buy_costs": 14.9,
+      "realized": 0.0,
+      "last_close": 2502.0
+    }
+  ],
+  "stats": {
+    "trades": 1,
+    "win_rate": 0.0,
+    "avg_r": -1.05,
+    "expectancy_rs": -905.05,
+    "profit_factor": 0.0,
+    "net": -905.05,
+    "avg_win": 0,
+    "avg_loss": -905.05
+  },
+  "generated_at": "2026-12-23T19:42:10.083939+00:00",
+  "universe_size": 486,
+  "data": {
+    "latest_stock_date": "2026-12-23",
+    "index_last_real": "2026-12-23",
+    "yahoo_stock_end": "2026-12-22",
+    "yahoo_index_end": "2026-12-21",
+    "nse_days_added": [
+      "2026-12-23"
+    ],
+    "index_filled_from_etf": []
+  }
+}

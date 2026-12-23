@@ -13,31 +13,11 @@
     "target": 1481.3,
     "half_done": false,
     "reached_1r": false,
-    "bars_held": 9,
+    "bars_held": 10,
     "pending_exit": null,
     "buy_costs": 13.67,
     "realized": 0.0,
-    "last_close": 1299.7
-  },
-  {
-    "symbol": "INDIGO",
-    "sector": "Services",
-    "signal_date": "2026-12-11",
-    "entry_date": "2026-12-14",
-    "entry_price": 5800.0,
-    "initial_stop": 5367.6,
-    "stop": 5367.6,
-    "qty": 2,
-    "qty_open": 2,
-    "r": 432.4,
-    "target": 6664.8,
-    "half_done": false,
-    "reached_1r": false,
-    "bars_held": 7,
-    "pending_exit": null,
-    "buy_costs": 13.77,
-    "realized": 0.0,
-    "last_close": 5473.0
+    "last_close": 1306.9
   },
   {
     "symbol": "ANANDRATHI",
@@ -53,10 +33,10 @@
     "target": 2863.4,
     "half_done": false,
     "reached_1r": false,
-    "bars_held": 3,
+    "bars_held": 4,
     "pending_exit": null,
     "buy_costs": 14.9,
     "realized": 0.0,
-    "last_close": 2487.9
+    "last_close": 2502.0
   }
 ]
