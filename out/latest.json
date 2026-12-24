@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-23",
+  "as_of": "2026-12-24",
   "mode": "paper",
   "market": {
     "ok": true,
-    "close": 25526.0,
-    "fast": 24687.985914062498,
-    "slow": 24014.659212890627
+    "close": 25280.4,
+    "fast": 24746.326906249997,
+    "slow": 24016.732712890625
   },
   "breakers": {
     "entries_allowed": true,
@@ -18,22 +18,7 @@
   "signals": [],
   "passed_over": [],
   "opened": [],
-  "exits": [
-    {
-      "date": "2026-12-23",
-      "symbol": "INDIGO",
-      "qty": 2,
-      "price": 5367.6,
-      "reason": "stop",
-      "gross": -864.8,
-      "costs": 40.25,
-      "net": -905.05,
-      "entry_date": "2026-12-14",
-      "entry_price": 5800.0,
-      "r_money": 864.8,
-      "closes_trade": true
-    }
-  ],
+  "exits": [],
   "skipped": [],
   "positions": [
     {
@@ -50,11 +35,11 @@
       "target": 1481.3,
       "half_done": false,
       "reached_1r": false,
-      "bars_held": 10,
+      "bars_held": 11,
       "pending_exit": null,
       "buy_costs": 13.67,
       "realized": 0.0,
-      "last_close": 1306.9
+      "last_close": 1289.4
     },
     {
       "symbol": "ANANDRATHI",
@@ -70,11 +55,11 @@
       "target": 2863.4,
       "half_done": false,
       "reached_1r": false,
-      "bars_held": 4,
+      "bars_held": 5,
       "pending_exit": null,
       "buy_costs": 14.9,
       "realized": 0.0,
-      "last_close": 2502.0
+      "last_close": 2480.0
     }
   ],
   "stats": {
@@ -87,15 +72,15 @@
     "avg_win": 0,
     "avg_loss": -905.05
   },
-  "generated_at": "2026-12-23T19:42:10.083939+00:00",
+  "generated_at": "2026-12-24T19:39:46.433519+00:00",
   "universe_size": 486,
   "data": {
-    "latest_stock_date": "2026-12-23",
-    "index_last_real": "2026-12-23",
-    "yahoo_stock_end": "2026-12-22",
-    "yahoo_index_end": "2026-12-21",
+    "latest_stock_date": "2026-12-24",
+    "index_last_real": "2026-12-24",
+    "yahoo_stock_end": "2026-12-23",
+    "yahoo_index_end": "2026-12-23",
     "nse_days_added": [
-      "2026-12-23"
+      "2026-12-24"
     ],
     "index_filled_from_etf": []
   }
