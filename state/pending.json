@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "symbol": "SANSERA",
+    "signal_date": "2026-12-30",
+    "close": 5511.5,
+    "base_high": 5500.0,
+    "base_low": 5114.4,
+    "base_days": 15,
+    "stop": 5088.8,
+    "risk_per_share": 422.7,
+    "risk_pct": 0.0767,
+    "qty": 2,
+    "value": 11023.0,
+    "max_loss": 845.4,
+    "target": 6356.9,
+    "max_entry": 5676.8,
+    "volume_ratio": 6.5,
+    "rs_pct": 0.992,
+    "sector": "Automobile and Auto Components"
+  }
+]

@@ -13,7 +13,7 @@
     "target": 1481.3,
     "half_done": false,
     "reached_1r": false,
-    "bars_held": 13,
+    "bars_held": 14,
     "pending_exit": null,
     "buy_costs": 13.67,
     "realized": 0.0,
@@ -33,10 +33,10 @@
     "target": 2863.4,
     "half_done": false,
     "reached_1r": false,
-    "bars_held": 7,
+    "bars_held": 8,
     "pending_exit": null,
     "buy_costs": 14.9,
     "realized": 0.0,
-    "last_close": 2485.0
+    "last_close": 2465.0
   }
 ]

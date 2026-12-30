@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "mode": "paper",
   "market": {
     "ok": true,
-    "close": 25274.85,
-    "fast": 24852.743953125002,
-    "slow": 24023.828214843747
+    "close": 25078.65,
+    "fast": 24894.369953125,
+    "slow": 24026.969216796875
   },
   "breakers": {
     "entries_allowed": true,
@@ -15,8 +15,49 @@
   },
   "action_required": false,
   "actions": [],
-  "signals": [],
-  "passed_over": [],
+  "signals": [
+    {
+      "symbol": "SANSERA",
+      "signal_date": "2026-12-30",
+      "close": 5511.5,
+      "base_high": 5500.0,
+      "base_low": 5114.4,
+      "base_days": 15,
+      "stop": 5088.8,
+      "risk_per_share": 422.7,
+      "risk_pct": 0.0767,
+      "qty": 2,
+      "value": 11023.0,
+      "max_loss": 845.4,
+      "target": 6356.9,
+      "max_entry": 5676.8,
+      "volume_ratio": 6.5,
+      "rs_pct": 0.992,
+      "sector": "Automobile and Auto Components"
+    }
+  ],
+  "passed_over": [
+    {
+      "symbol": "SONACOMS",
+      "signal_date": "2026-12-30",
+      "close": 1034.0,
+      "base_high": 1016.45,
+      "base_low": 961.4,
+      "base_days": 15,
+      "stop": 956.55,
+      "risk_per_share": 77.45,
+      "risk_pct": 0.0749,
+      "qty": 12,
+      "value": 12408.0,
+      "max_loss": 929.4,
+      "target": 1188.9,
+      "max_entry": 1065.0,
+      "volume_ratio": 2.28,
+      "rs_pct": 0.986,
+      "sector": "Automobile and Auto Components",
+      "why_not": "3 trades already open"
+    }
+  ],
   "opened": [],
   "exits": [],
   "skipped": [],
@@ -35,7 +76,7 @@
       "target": 1481.3,
       "half_done": false,
       "reached_1r": false,
-      "bars_held": 13,
+      "bars_held": 14,
       "pending_exit": null,
       "buy_costs": 13.67,
       "realized": 0.0,
@@ -55,11 +96,11 @@
       "target": 2863.4,
       "half_done": false,
       "reached_1r": false,
-      "bars_held": 7,
+      "bars_held": 8,
       "pending_exit": null,
       "buy_costs": 14.9,
       "realized": 0.0,
-      "last_close": 2485.0
+      "last_close": 2465.0
     }
   ],
   "stats": {
@@ -72,15 +113,15 @@
     "avg_win": 0,
     "avg_loss": -905.05
   },
-  "generated_at": "2026-12-29T20:57:20.619172+00:00",
-  "universe_size": 486,
+  "generated_at": "2026-12-30T23:50:16.307412+00:00",
+  "universe_size": 485,
   "data": {
-    "latest_stock_date": "2026-12-29",
-    "index_last_real": "2026-12-29",
-    "yahoo_stock_end": "2026-12-28",
-    "yahoo_index_end": "2026-12-28",
+    "latest_stock_date": "2026-12-30",
+    "index_last_real": "2026-12-30",
+    "yahoo_stock_end": "2026-12-29",
+    "yahoo_index_end": "2026-12-29",
     "nse_days_added": [
-      "2026-12-29"
+      "2026-12-30"
     ],
     "index_filled_from_etf": []
   }

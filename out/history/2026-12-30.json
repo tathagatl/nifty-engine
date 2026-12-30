@@ -1,0 +1,128 @@
+{
+  "as_of": "2026-12-30",
+  "mode": "paper",
+  "market": {
+    "ok": true,
+    "close": 25078.65,
+    "fast": 24894.369953125,
+    "slow": 24026.969216796875
+  },
+  "breakers": {
+    "entries_allowed": true,
+    "reasons": [],
+    "month_pnl": -905.05,
+    "equity": 39094.95
+  },
+  "action_required": false,
+  "actions": [],
+  "signals": [
+    {
+      "symbol": "SANSERA",
+      "signal_date": "2026-12-30",
+      "close": 5511.5,
+      "base_high": 5500.0,
+      "base_low": 5114.4,
+      "base_days": 15,
+      "stop": 5088.8,
+      "risk_per_share": 422.7,
+      "risk_pct": 0.0767,
+      "qty": 2,
+      "value": 11023.0,
+      "max_loss": 845.4,
+      "target": 6356.9,
+      "max_entry": 5676.8,
+      "volume_ratio": 6.5,
+      "rs_pct": 0.992,
+      "sector": "Automobile and Auto Components"
+    }
+  ],
+  "passed_over": [
+    {
+      "symbol": "SONACOMS",
+      "signal_date": "2026-12-30",
+      "close": 1034.0,
+      "base_high": 1016.45,
+      "base_low": 961.4,
+      "base_days": 15,
+      "stop": 956.55,
+      "risk_per_share": 77.45,
+      "risk_pct": 0.0749,
+      "qty": 12,
+      "value": 12408.0,
+      "max_loss": 929.4,
+      "target": 1188.9,
+      "max_entry": 1065.0,
+      "volume_ratio": 2.28,
+      "rs_pct": 0.986,
+      "sector": "Automobile and Auto Components",
+      "why_not": "3 trades already open"
+    }
+  ],
+  "opened": [],
+  "exits": [],
+  "skipped": [],
+  "positions": [
+    {
+      "symbol": "MOTILALOFS",
+      "sector": "Financial Services",
+      "signal_date": "2026-12-09",
+      "entry_date": "2026-12-10",
+      "entry_price": 1279.5,
+      "initial_stop": 1178.6,
+      "stop": 1178.6,
+      "qty": 9,
+      "qty_open": 9,
+      "r": 100.9,
+      "target": 1481.3,
+      "half_done": false,
+      "reached_1r": false,
+      "bars_held": 14,
+      "pending_exit": null,
+      "buy_costs": 13.67,
+      "realized": 0.0,
+      "last_close": 1325.0
+    },
+    {
+      "symbol": "ANANDRATHI",
+      "sector": "Financial Services",
+      "signal_date": "2026-12-17",
+      "entry_date": "2026-12-18",
+      "entry_price": 2509.5,
+      "initial_stop": 2332.55,
+      "stop": 2332.55,
+      "qty": 5,
+      "qty_open": 5,
+      "r": 176.95,
+      "target": 2863.4,
+      "half_done": false,
+      "reached_1r": false,
+      "bars_held": 8,
+      "pending_exit": null,
+      "buy_costs": 14.9,
+      "realized": 0.0,
+      "last_close": 2465.0
+    }
+  ],
+  "stats": {
+    "trades": 1,
+    "win_rate": 0.0,
+    "avg_r": -1.05,
+    "expectancy_rs": -905.05,
+    "profit_factor": 0.0,
+    "net": -905.05,
+    "avg_win": 0,
+    "avg_loss": -905.05
+  },
+  "generated_at": "2026-12-30T23:50:16.307412+00:00",
+  "universe_size": 485,
+  "data": {
+    "latest_stock_date": "2026-12-30",
+    "index_last_real": "2026-12-30",
+    "yahoo_stock_end": "2026-12-29",
+    "yahoo_index_end": "2026-12-29",
+    "nse_days_added": [
+      "2026-12-30"
+    ],
+    "index_filled_from_etf": []
+  }
+}
