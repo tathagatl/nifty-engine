@@ -13,11 +13,11 @@
     "target": 1481.3,
     "half_done": false,
     "reached_1r": false,
-    "bars_held": 14,
-    "pending_exit": null,
+    "bars_held": 15,
+    "pending_exit": "time stop (15 days without +1R)",
     "buy_costs": 13.67,
     "realized": 0.0,
-    "last_close": 1325.0
+    "last_close": 1352.0
   },
   {
     "symbol": "ANANDRATHI",
@@ -33,10 +33,30 @@
     "target": 2863.4,
     "half_done": false,
     "reached_1r": false,
-    "bars_held": 8,
+    "bars_held": 9,
     "pending_exit": null,
     "buy_costs": 14.9,
     "realized": 0.0,
-    "last_close": 2465.0
+    "last_close": 2490.0
+  },
+  {
+    "symbol": "SANSERA",
+    "sector": "Automobile and Auto Components",
+    "signal_date": "2026-12-30",
+    "entry_date": "2026-12-31",
+    "entry_price": 5525.0,
+    "initial_stop": 5088.8,
+    "stop": 5088.8,
+    "qty": 2,
+    "qty_open": 2,
+    "r": 436.2,
+    "target": 6397.4,
+    "half_done": false,
+    "reached_1r": false,
+    "bars_held": 1,
+    "pending_exit": null,
+    "buy_costs": 13.12,
+    "realized": 0.0,
+    "last_close": 5486.9
   }
 ]
