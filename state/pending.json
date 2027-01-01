@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "symbol": "EICHERMOT",
+    "signal_date": "2027-01-01",
+    "close": 8846.0,
+    "base_high": 8530.0,
+    "base_low": 8190.0,
+    "base_days": 15,
+    "stop": 8149.05,
+    "risk_per_share": 696.95,
+    "risk_pct": 0.0788,
+    "qty": 1,
+    "value": 8846.0,
+    "max_loss": 696.95,
+    "target": 10239.9,
+    "max_entry": 9111.35,
+    "volume_ratio": 2.39,
+    "rs_pct": 0.874,
+    "sector": "Automobile and Auto Components"
+  }
+]

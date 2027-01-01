@@ -12,5 +12,19 @@
     "entry_price": 5800.0,
     "r_money": 864.8,
     "closes_trade": true
+  },
+  {
+    "date": "2027-01-01",
+    "symbol": "MOTILALOFS",
+    "qty": 9,
+    "price": 1340.1,
+    "reason": "time stop (15 days without +1R)",
+    "gross": 545.4,
+    "costs": 41.52,
+    "net": 503.88,
+    "entry_date": "2026-12-10",
+    "entry_price": 1279.5,
+    "r_money": 908.1,
+    "closes_trade": true
   }
 ]
